@@ -1,0 +1,6 @@
+Compare map() and filter().
+map()	                filter()
+Transforms elements	Selects elements
+Applies function	Applies condition
+Output size same	Output may be smaller
+Combines into one       Selects some elements from a list

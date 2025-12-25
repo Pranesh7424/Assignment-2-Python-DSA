@@ -1,0 +1,5 @@
+Feature--------List-----------Tuple
+Mutability-----Mutable--------Immutable
+Syntax---------[ ]------------( )
+Performance----Slower---------Faster
+Use Case-------Dynamic data---Fixed data

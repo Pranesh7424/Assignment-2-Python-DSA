@@ -1,0 +1,1 @@
+No. Tuples are immutable, meaning their elements cannot be changed after creation.
